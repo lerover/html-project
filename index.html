@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A beginner-friendly HTML-only music store page.">
+  <title>SoundShelf Music Store</title>
+</head>
+<body id="top">
+  <header>
+    <h1>SoundShelf Music Store</h1>
+    <p>Your beginner-friendly stop for albums, instruments, and music gear.</p>
+
+    <nav>
+      <a href="#featured">Featured</a> |
+      <a href="#albums">Albums</a> |
+      <a href="#instruments">Instruments</a> |
+      <a href="#offers">Offers</a> |
+      <a href="#order">Order</a> |
+      <a href="#challenges">Challenges</a>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+    <section aria-labelledby="welcome-title">
+      <h2 id="welcome-title">Welcome</h2>
+      <p>SoundShelf is a practice project made only with HTML. It shows how to build a full web page structure without using CSS or JavaScript.</p>
+      <p>In this page, you will find product sections, tables, lists, forms, and semantic HTML elements that beginners should learn early.</p>
+    </section>
+
+    <section id="featured" aria-labelledby="featured-title">
+      <h2 id="featured-title">Featured Picks</h2>
+
+      <article>
+        <h3>Album of the Week</h3>
+        <figure>
+          <img src="./assets/img/image3.webp" alt="Midnight Echoes album cover">
+          <figcaption><strong>Midnight Echoes</strong> by Aurora Lane</figcaption>
+        </figure>
+        <p>A calm indie-pop album for late-night listening.</p>
+        <p>Price: <strong>$14.99</strong></p>
+      </article>
+
+      <article>
+        <h3>Instrument of the Week</h3>
+        <figure>
+          <img src="./assets/img/image4.webp" alt="Beginner acoustic guitar">
+          <figcaption><strong>Beginner Acoustic Guitar</strong></figcaption>
+        </figure>
+        <p>A simple acoustic guitar made for new players.</p>
+        <p>Price: <strong>$119.00</strong></p>
+      </article>
+    </section>
+
+    <hr>
+
+    <section aria-labelledby="media-title">
+      <h2 id="media-title">Media Preview</h2>
+      <p>This section teaches beginners how to use HTML media elements without JavaScript.</p>
+
+      <article>
+        <h3>Video Introduction</h3>
+        <video controls width="320">
+          <source src="./assets/video/sample.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <p>This video area can be used for a store tour, album trailer, or instrument demo.</p>
+      </article>
+
+      <article>
+        <h3>Audio Sample</h3>
+        <audio controls>
+          <source src="./assets/audio/sample.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <p>This audio player can preview a song sample, podcast clip, or guitar recording.</p>
+      </article>
+    </section>
+
+    <hr>
+
+    <section id="albums" aria-labelledby="albums-title">
+      <h2 id="albums-title">Top Albums</h2>
+      <table border="1">
+        <caption>Popular album collection</caption>
+        <thead>
+          <tr>
+            <th scope="col">Album</th>
+            <th scope="col">Artist</th>
+            <th scope="col">Genre</th>
+            <th scope="col">Format</th>
+            <th scope="col">Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Midnight Echoes</td>
+            <td>Aurora Lane</td>
+            <td>Indie Pop</td>
+            <td>CD</td>
+            <td>$14.99</td>
+          </tr>
+          <tr>
+            <td>Street Lights</td>
+            <td>The West Avenue</td>
+            <td>Rock</td>
+            <td>Vinyl</td>
+            <td>$22.50</td>
+          </tr>
+          <tr>
+            <td>Blue Horizon</td>
+            <td>J. Rivers Trio</td>
+            <td>Jazz</td>
+            <td>CD</td>
+            <td>$16.00</td>
+          </tr>
+          <tr>
+            <td>Neon Beats</td>
+            <td>DJ Nova</td>
+            <td>Electronic</td>
+            <td>Digital Card</td>
+            <td>$11.75</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr>
+
+    <section id="instruments" aria-labelledby="instruments-title">
+      <h2 id="instruments-title">Instruments and Gear</h2>
+
+      <article>
+        <h3>Starter Collection</h3>
+        <ul>
+          <li>Acoustic Guitar</li>
+          <li>Portable Keyboard</li>
+          <li>Practice Drum Pad</li>
+          <li>Studio Headphones</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Why beginners choose these items</h3>
+        <ol>
+          <li>They are affordable.</li>
+          <li>They are easier to learn with.</li>
+          <li>They work well for home practice.</li>
+          <li>They help build basic music skills.</li>
+        </ol>
+      </article>
+
+      <article>
+        <h3>Gear Details</h3>
+        <dl>
+          <dt>Acoustic Guitar</dt>
+          <dd>A wooden string instrument often used for beginner lessons and songwriting.</dd>
+
+          <dt>Keyboard</dt>
+          <dd>An electronic piano-style instrument with multiple sounds and learning features.</dd>
+
+          <dt>Headphones</dt>
+          <dd>Useful for private listening, mixing practice, and online music lessons.</dd>
+        </dl>
+      </article>
+    </section>
+
+    <hr>
+
+    <section id="offers" aria-labelledby="offers-title">
+      <h2 id="offers-title">Weekly Offers</h2>
+      <p>These bundle deals are useful for learning how grouped content can be shown in HTML.</p>
+
+      <table border="1">
+        <caption>Special bundle prices</caption>
+        <thead>
+          <tr>
+            <th scope="col">Bundle</th>
+            <th scope="col">Includes</th>
+            <th scope="col">Bundle Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>New Guitarist Pack</td>
+            <td>Guitar, pick set, strap</td>
+            <td>$135.00</td>
+          </tr>
+          <tr>
+            <td>Home Studio Pack</td>
+            <td>Headphones, mic stand, notebook</td>
+            <td>$75.00</td>
+          </tr>
+          <tr>
+            <td>Jazz Lover Pack</td>
+            <td>2 CDs, 1 vinyl, poster</td>
+            <td>$40.00</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr>
+
+    <section id="order" aria-labelledby="order-title">
+      <h2 id="order-title">Place a Simple Order</h2>
+      <p>This form does not use JavaScript. It is here to help beginners practice form elements and page structure.</p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Customer Information</legend>
+
+          <p>
+            <label for="full-name">Full Name:</label><br>
+            <input type="text" id="full-name" name="full_name" placeholder="Enter your name" required>
+          </p>
+
+          <p>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Order Details</legend>
+
+          <p>
+            <label for="product">Choose a product:</label><br>
+            <select id="product" name="product">
+              <option value="album-midnight-echoes">Midnight Echoes Album</option>
+              <option value="album-street-lights">Street Lights Vinyl</option>
+              <option value="guitar">Beginner Acoustic Guitar</option>
+              <option value="keyboard">Portable Keyboard</option>
+              <option value="headphones">Studio Headphones</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="quantity">Quantity:</label><br>
+            <input type="number" id="quantity" name="quantity" min="1" max="10" value="1">
+          </p>
+
+          <p>
+            Preferred format:<br>
+            <input type="radio" id="cd" name="format" value="cd">
+            <label for="cd">CD</label><br>
+
+            <input type="radio" id="vinyl" name="format" value="vinyl">
+            <label for="vinyl">Vinyl</label><br>
+
+            <input type="radio" id="digital" name="format" value="digital">
+            <label for="digital">Digital</label>
+          </p>
+
+          <p>
+            Extras:<br>
+            <input type="checkbox" id="gift-wrap" name="extras" value="gift_wrap">
+            <label for="gift-wrap">Gift wrap</label><br>
+
+            <input type="checkbox" id="newsletter" name="extras" value="newsletter">
+            <label for="newsletter">Join newsletter</label>
+          </p>
+
+          <p>
+            <label for="notes">Order Notes:</label><br>
+            <textarea id="notes" name="notes" rows="5" cols="40" placeholder="Write any special request here"></textarea>
+          </p>
+        </fieldset>
+
+        <p>
+          <button type="submit">Submit Order</button>
+          <button type="reset">Reset Form</button>
+        </p>
+      </form>
+    </section>
+
+    <hr>
+
+    <section aria-labelledby="faq-title">
+      <h2 id="faq-title">Store Questions</h2>
+
+      <details>
+        <summary>Do I need an account to order?</summary>
+        <p>No. This sample page does not include account features. It is only a practice design.</p>
+      </details>
+
+      <details>
+        <summary>Can I buy both albums and instruments?</summary>
+        <p>Yes. The page is structured like a simple store that can display many product types.</p>
+      </details>
+
+      <details>
+        <summary>Why does the page look simple?</summary>
+        <p>Because this project uses only HTML. It focuses on structure before design and interactivity.</p>
+      </details>
+    </section>
+
+    <hr>
+
+    
+  </main>
+
+  <hr>
+
+  <footer>
+    <p><strong>SoundShelf Music Store</strong></p>
+    <p>Email: hello@soundshelf.example</p>
+    <p>Phone: +1 (555) 123-4567</p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+</body>
+</html>
